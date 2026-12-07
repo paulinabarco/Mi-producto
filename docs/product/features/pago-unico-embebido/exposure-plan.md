@@ -1,6 +1,7 @@
 # Plan de exposición: Pago único embebido
+created: 2026-11-23 09:48
 
-**Spec:** product/specs/2026-11-22-1042-pago-unico-embebido.md
+**Spec:** docs/product/features/pago-unico-embebido/spec.md
 
 ## Hipótesis (tomada del spec)
 Creemos que mostrar la oferta breve en el pago de facturas a independientes hará que al menos 1 % de quienes la ven toque "Quiero esta protección", y que al menos 60 % de quienes contratan paga 3 meses seguidos. Se falsifica si menos de 1 % toca la oferta en 3.000 usuarios únicos, o si menos de 60 % de quienes contratan paga 3 meses seguidos.

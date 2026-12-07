@@ -1,6 +1,6 @@
 # Survey: Cuando una enfermedad o un accidente te impide trabajar
 
-- **Opportunity:** independientes-sin-ingreso-incapacidad (product/opportunities/2026-11-10-1611-independientes-sin-ingreso-incapacidad.md)
+- **Opportunity:** independientes-sin-ingreso-incapacidad (docs/product/opportunities/independientes-sin-ingreso-incapacidad/brief.md)
 - **Learning goals:**
   1. Cuántos independientes tuvieron en 24 meses una incapacidad de 10 días o más, por cuánto tiempo y cuánto cayó su ingreso (decide si el problema sostiene el lanzamiento y el segmento).
   2. Cómo cubrieron la diferencia y si cotizan a EPS con incapacidad (valida las creencias 3 y 4 del overview).

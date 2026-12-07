@@ -1,8 +1,8 @@
 ---
+created: 2026-11-21 13:28
 opportunity: independientes-sin-ingreso-incapacidad
-solutions: product/solutions/2026-11-21-1229-independientes-sin-ingreso-incapacidad.md
+solutions: docs/product/opportunities/independientes-sin-ingreso-incapacidad/solutions.md
 status: designed
-created: 2026-11-21
 revised: 2026-11-21 (T1 y T2 rediseñadas por la PM antes de construir material; ver corrections.md)
 ---
 
@@ -22,7 +22,7 @@ revised: 2026-11-21 (T1 y T2 rediseñadas por la PM antes de construir material;
 - **What we do:** se muestra una oferta breve en la pantalla de pago de facturas a usuarios reales: nombre del producto, $8.800/mes, $500.000 si no puedes trabajar 10 días seguidos o más, y el botón "Quiero esta protección". Quien toca pasa a la pantalla ampliada de T2, completa un pre-registro sin cobro y ve el aviso de que el producto aún no está disponible.
 - **With whom:** usuarios Nequi que pagan facturas, con perfil de independiente. Mínimo 3.000 usuarios que vean la oferta (disponibilidad confirmada por la PM el 2026-11-21).
 - **Material needed:** la oferta breve con su botón, el enlace a la pantalla ampliada de T2, el pre-registro sin cobro y el aviso. Se registran vistas, toques y pre-registros completos. Se deja fuera cobro, póliza y datos sensibles como la cédula.
-- **Material:** product/tests/materials/t1-pago-unico-embebido/ (01-oferta-breve.md, 02-despues-del-toque.md, 03-hoja-de-captura.md). Aseguradora: Pepa.
+- **Material:** docs/product/opportunities/independientes-sin-ingreso-incapacidad/materials/t1-pago-unico-embebido/ (01-oferta-breve.md, 02-despues-del-toque.md, 03-hoja-de-captura.md). Aseguradora: Pepa.
 - **Duration:** 2 semanas, o hasta alcanzar el mínimo de vistas.
 - **Signal and threshold:** toques en "Quiero esta protección" sobre usuarios que ven la oferta breve. **Umbral: 1 %** (fijado por la PM el 2026-11-21, antes de correr). El pre-registro se reporta como dato, pero no decide: depende de la pantalla ampliada, que mide T2. El umbral no se mueve después de ver datos; cualquier cambio queda en `corrections.md`.
 - **Decision rule:** 1 % o más → `continue`; menos de 1 % → `change` (oferta o monto) o `discard`.
@@ -38,7 +38,7 @@ revised: 2026-11-21 (T1 y T2 rediseñadas por la PM antes de construir material;
 - **What we do:** se muestra la pantalla ampliada en una sesión de 20 minutos, con la tarea de "continuar hasta el pre-registro". Se le pide a la persona explicar con sus palabras qué cubre, desde qué día paga, cómo reclama y quién asegura.
 - **With whom:** 6 personas reales del segmento (independientes sin incapacidad pagada), sin limitarlas a quienes tocaron la oferta de T1. Pueden venir de la encuesta real, de la base de clientes o de quienes dejaron su consentimiento en el pre-registro de T1. Se registra el origen de cada una (tocó la oferta de T1 o no). No son los participantes `synthetic` de práctica.
 - **Material needed:** la pantalla ampliada con monto, fecha del primer cobro, aseguradora, qué cubre, desde qué día, cómo reclama (qué papel prueba la incapacidad), cómo cancelar y a quién llamar. Más el pre-registro sin cobro. Se deja fuera cualquier asistencia, recordatorio o login real.
-- **Material:** product/tests/materials/t2-pago-unico-embebido/ (01-pantalla-ampliada.md, 02-guion-de-sesion.md, 03-hoja-de-captura.md, 04-mensaje-de-reclutamiento.md). Construido el 2026-11-21 sin condiciones particulares (decisión de la PM); versión 2 ajustada el mismo día con hipótesis de un ensayo `synthetic`, que legal y Pepa aprobaron el 2026-11-21 (informado por la PM). **Conflicto abierto:** esa pantalla no puede producir la señal tal como está escrita ("desde qué día" y "cómo reclama"); no pasa a `ready` hasta que se cambie la señal en `/design-solution-tests` o se agreguen esos datos, y hasta que legal y Pepa aprueben el texto.
+- **Material:** docs/product/opportunities/independientes-sin-ingreso-incapacidad/materials/t2-pago-unico-embebido/ (01-pantalla-ampliada.md, 02-guion-de-sesion.md, 03-hoja-de-captura.md, 04-mensaje-de-reclutamiento.md). Construido el 2026-11-21 sin condiciones particulares (decisión de la PM); versión 2 ajustada el mismo día con hipótesis de un ensayo `synthetic`, que legal y Pepa aprobaron el 2026-11-21 (informado por la PM). **Conflicto abierto:** esa pantalla no puede producir la señal tal como está escrita ("desde qué día" y "cómo reclama"); no pasa a `ready` hasta que se cambie la señal en `/design-solution-tests` o se agreguen esos datos, y hasta que legal y Pepa aprueben el texto.
 - **Duration:** 6 sesiones de 20 minutos, en una semana. Puede correr antes o en paralelo con T1.
 - **Signal and threshold:** número de las 6 que explican bien qué cubre y desde qué día, y número que la ven como cobro oculto o piden hablar con una persona. Umbral: al menos 5 de 6 explican bien y como máximo 1 de 6 la ve como cobro oculto o pide una persona.
 - **Decision rule:** cumple ambos → `continue`. Falla en comprensión pero la reacción es positiva → `change` (rediseñar la pantalla ampliada y repetir). Falla en ambos → `discard` el canal embebido autogestionado.

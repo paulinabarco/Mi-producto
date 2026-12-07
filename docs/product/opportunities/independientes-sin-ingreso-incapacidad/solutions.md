@@ -1,8 +1,9 @@
 ---
+created: 2026-11-21 12:29
 opportunity: independientes-sin-ingreso-incapacidad
 status: testing-several
 chosen: pago-unico-embebido, oferta-push-propension
-tests: product/tests/2026-11-21-1328-independientes-sin-ingreso-incapacidad.md
+tests: docs/product/opportunities/independientes-sin-ingreso-incapacidad/solution-tests.md
 ---
 
 # Solutions for: Independientes sin ingreso al incapacitarse
@@ -11,10 +12,10 @@ tests: product/tests/2026-11-21-1328-independientes-sin-ingreso-incapacidad.md
 - La creencia 3 (`[opportunity: independientes-sin-ingreso-incapacidad] [value]`) sigue sin anotación en el overview: no está `contradicted` ni `confirmed`.
 - Investigación de mercado (`secondary`): cerca del 61 % de las incapacidades dura menos de 10 días en afiliados formales, así que el disparador de 10 días se activaría en una minoría. No hay datos de independientes informales. Lulo y BBVA ya venden coberturas parecidas y no publican ventas.
 - Las creencias 1 y 2 (pago real y retención) y la 6 (venta autogestionada) siguen sin evidencia real. El banner (170.374 segundos taps) mide interés y es `unverified`.
-- Solo hay evidencia `synthetic` de ejercicios de práctica (nota y ensayos, no en `product/`): el problema se parte en dos grupos de tamaño parecido (5 con deuda informal o mora, 5 que lo absorbieron con colchón, ayuda o ayudante); los $500.000 cubren entre el 20 % y el 60 % de lo que faltó (mediana de lo que faltó: $1.200.000); la compra dentro de la factura repite el mecanismo de cobro invisible que explica 7 de 10 cancelaciones de seguros; 9 de 12 cumplen alguna condición que la guía fija para falsificar la creencia 6. Son señales, no pruebas.
+- Solo hay evidencia `synthetic` de ejercicios de práctica (nota y ensayos, no en `docs/product/`): el problema se parte en dos grupos de tamaño parecido (5 con deuda informal o mora, 5 que lo absorbieron con colchón, ayuda o ayudante); los $500.000 cubren entre el 20 % y el 60 % de lo que faltó (mediana de lo que faltó: $1.200.000); la compra dentro de la factura repite el mecanismo de cobro invisible que explica 7 de 10 cancelaciones de seguros; 9 de 12 cumplen alguna condición que la guía fija para falsificar la creencia 6. Son señales, no pruebas.
 
 ## Baseline: what people do today
-Fiado con el tendero, natillera o vaca, ayuda de familia, atrasos con mora, adelantos de clientas y, en los casos más duros, el gota a gota (hasta 12,1 % del endeudamiento de hogares de menores ingresos, `secondary`; en las entrevistas de práctica `synthetic`, costó entre 30 % y 40 % más en semanas). Quien cotiza cobra la incapacidad de la EPS tarde (50 a 60 días, `synthetic`) o no la cobra si está en mora. Fuentes: product/research/2026-11-08-mercado-seguro-ingresos.md (`secondary`), lo afirmado por el equipo (`unverified`) y las entrevistas de práctica (`synthetic`).
+Fiado con el tendero, natillera o vaca, ayuda de familia, atrasos con mora, adelantos de clientas y, en los casos más duros, el gota a gota (hasta 12,1 % del endeudamiento de hogares de menores ingresos, `secondary`; en las entrevistas de práctica `synthetic`, costó entre 30 % y 40 % más en semanas). Quien cotiza cobra la incapacidad de la EPS tarde (50 a 60 días, `synthetic`) o no la cobra si está en mora. Fuentes: docs/product/evidence/research/2026-11-08-mercado-seguro-ingresos.md (`secondary`), lo afirmado por el equipo (`unverified`) y las entrevistas de práctica (`synthetic`).
 
 ## Alternatives
 ### A1. Pago único embebido (`pago-unico-embebido`)

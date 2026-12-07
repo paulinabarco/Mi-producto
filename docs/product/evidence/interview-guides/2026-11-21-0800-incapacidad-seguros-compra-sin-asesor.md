@@ -1,6 +1,6 @@
 # Interview guide: incapacidad, seguros voluntarios y compra sin asesor
 
-- **Opportunity:** independientes-sin-ingreso-incapacidad (product/opportunities/2026-11-10-1611-independientes-sin-ingreso-incapacidad.md)
+- **Opportunity:** independientes-sin-ingreso-incapacidad (docs/product/opportunities/independientes-sin-ingreso-incapacidad/brief.md)
 - **Learning goals:**
   1. Cómo se vive un episodio de incapacidad de 10 días o más: qué pasó con el ingreso y los gastos fijos, a quién recurrió, qué fue lo más difícil.
      - Creencias en riesgo: 3 y 4. Decisión: si el problema sostiene el lanzamiento y a qué segmento hablarle.
@@ -63,7 +63,7 @@ S4. En esos días sin trabajar que me contaste, ¿más o menos cuánto dinero te
 - Agradecimiento y qué se hará con la grabación.
 
 ## Recruitment plan
-- **Fuente principal:** quienes acepten la conversación en la encuesta (R1 y R2), de los canales de [product/surveys/2026-11-21-0735-incapacidad-independientes.md]. No se repiten sus canales.
+- **Fuente principal:** quienes acepten la conversación en la encuesta (R1 y R2), de los canales de [docs/product/evidence/surveys/2026-11-21-0735-incapacidad-independientes.md]. No se repiten sus canales.
 - **Prioridad:** primero quienes contradicen una creencia. Grupo A: los que cubrieron con ahorros o no vieron caer su ingreso (Q3 "Todo" o "Más de la mitad", Q4 "Sí, completamente", Q5 "Ahorros"). Grupo B: los que cancelaron por una razón distinta a "no lo usé".
 - **Hueco que la encuesta no cubre:** quien casi no usa apps (perfil de Álvaro). Referidos de los entrevistados (pregunta de cierre) y contacto directo por WhatsApp.
 - **Screener (Grupo A):** trabaja por cuenta propia y de eso saca la mayor parte de sus ingresos; tuvo una incapacidad de 10 días o más en 24 meses (Q2 de la encuesta). **Descalifica** si tiene contrato laboral, trabaja en Nequi o en la aseguradora aliada, o no acepta la grabación de audio.

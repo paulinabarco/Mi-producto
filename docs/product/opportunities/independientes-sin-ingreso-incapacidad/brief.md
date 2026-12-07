@@ -1,4 +1,5 @@
 ---
+created: 2026-11-10 16:11
 status: framed
 segment: Independientes informales de ingresos medios a bajos (dueños de negocio pequeño o prestadores de servicios) que viven de su trabajo diario
 personas: yesenia-cardenas, wilmer-ospina, alvaro-mejia
@@ -20,12 +21,12 @@ Cuando un independiente informal no puede trabajar por enfermedad o accidente, s
 ## Signals
 | Signal | Provenance | Source |
 |---|---|---|
-| Informalidad laboral de 54,5 % (abr–jun 2026) | secondary | product/research/2026-11-08-mercado-seguro-ingresos.md (Infobae/DANE) |
+| Informalidad laboral de 54,5 % (abr–jun 2026) | secondary | docs/product/evidence/research/2026-11-08-mercado-seguro-ingresos.md (Infobae/DANE) |
 | Cotización contributiva de independientes cercana al 13 % en Colombia | secondary | misma investigación (BID, vía resumen) |
 | Aporte mínimo de un independiente: $499.008/mes sin ARL ni caja | secondary | misma investigación (Publimetro) |
 | Lulo (oct. 2026) y BBVA (oct. 2026) lanzaron coberturas de incapacidad/desempleo | secondary | misma investigación |
 | Los independientes recurren a deuda informal, familia, ahorros o atrasos al perder ingresos | unverified | afirmado por el equipo, sin datos |
-| Yesenia, Wilmer y Álvaro describen el problema en su historia | synthetic | product/personas/ |
+| Yesenia, Wilmer y Álvaro describen el problema en su historia | synthetic | docs/product/personas/ |
 | Banner: 206 mil clics, 170.374 segundos taps y 37.543 taps en planes. Mide interés en un producto, no la existencia del problema | unverified | contado por el equipo, no guardado en archivo |
 
 ## Business outcome
